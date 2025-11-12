@@ -1,24 +1,58 @@
 <!doctype html>
 <html lang="en">
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Document Preview</title>
-  <style>
-    html, body {
-      margin: 0;
-      height: 100%;
-      overflow: hidden;
-    }
-    iframe {
-      border: none;
-      width: 100%;
-      height: 100%;
-    }
-  </style>
-
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Document Preview</title>
+    <style>
+      html, body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+      }
+      iframe {
+        border: none;
+        width: 100%;
+        height: 100%;
+      }
+      .poster-button {
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        width: 60px;
+        height: 60px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        transition: transform 0.2s, box-shadow 0.2s;
+        z-index: 1000;
+      }
+      .poster-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      }
+      .poster-button svg {
+        width: 40px;
+        height: 40px;
+      }
+    </style>
+  </head>
   <body>
     <iframe
       src="https://view.officeapps.live.com/op/embed.aspx?src=https://mattblr.github.io/niamh/haemato final abstract.docx">
     </iframe>
+    
+    <a href="/poster" class="poster-button" title="View poster">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- PowerPoint icon -->
+        <rect x="4" y="3" width="16" height="18" rx="2" fill="#D24726"/>
+        <path d="M9 8H13.5C14.8807 8 16 9.11929 16 10.5C16 11.8807 14.8807 13 13.5 13H11V16H9V8Z" fill="white"/>
+        <path d="M11 11H13.5C13.7761 11 14 10.7761 14 10.5C14 10.2239 13.7761 10 13.5 10H11V11Z" fill="white"/>
+      </svg>
+    </a>
   </body>
 </html>
