@@ -1,24 +1,57 @@
 <!doctype html>
 <html lang="en">
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Document Preview</title>
-  <style>
-    html, body {
-      margin: 0;
-      height: 100%;
-      overflow: hidden;
-    }
-    iframe {
-      border: none;
-      width: 100%;
-      height: 100%;
-    }
-  </style>
-
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Poster: A Study On The Use Of MRI With Iron Quantification In Patients With Non C282Y Homozygous Hyperferritinaemia - Dr Niamh Toland</title>
+    <style>
+      html, body {
+        margin: 0;
+        height: 100%;
+        overflow: hidden;
+      }
+      iframe {
+        border: none;
+        width: 100%;
+        height: 100%;
+      }
+      .abstract-button {
+        position: absolute;
+        bottom: 20px;
+        right: 20px;
+        width: 60px;
+        height: 60px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        transition: transform 0.2s, box-shadow 0.2s;
+        z-index: 1000;
+      }
+      .abstract-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      }
+      .abstract-button svg {
+        width: 40px;
+        height: 40px;
+      }
+    </style>
+  </head>
   <body>
     <iframe
       src="https://view.officeapps.live.com/op/embed.aspx?src=https://mattblr.github.io/niamh/ISG POSTER.pptx">
     </iframe>
+    
+    <a href="/niamh" class="abstract-button" title="View abstract">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Word icon -->
+        <rect x="4" y="3" width="16" height="18" rx="2" fill="#2B579A"/>
+        <path d="M7 8H8.5L10 13L11.5 8H13L14.5 13L16 8H17.5L15.5 16H14L12.5 11L11 16H9.5L7 8Z" fill="white"/>
+      </svg>
+    </a>
   </body>
 </html>
